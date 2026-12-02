@@ -1,1 +1,2 @@
-# chem250project
+# RHF Python Implementation
+Restricted Hartree-Fock (RHF) Solver + DIIS built in Python. PySCF is used to generate electron integrals/overlap and then Fock matrix and density are computed using the SCF procedure with an additional SCF+DIIS function. Both functions have optional inputs iter, tol, and dis which represent the maximum number of SCF iterations, the SCF energy convergence threshold, and if DIIS is used respectively. If left blank they default to 100, 1e-8, and True respectively. In order to generate RHF energy output, uncomment one of the 2 small molecules generated in main.py (or make a different one) and then run main.py, the number of iterations and the RHF energy will be printed to the terminal
